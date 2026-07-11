@@ -1,0 +1,36 @@
+# ???? (ARM ELF ???)
+drop
+drop_pad
+exploit
+exploit_tmp.c
+
+# Windows ?????
+*.exe
+*.bat
+
+# sdb (? Tizen Studio SDK ????)
+sdb.exe
+
+# ???????
+*.o
+*.out
+*.elf
+
+# ?? dump
+*.img
+
+# Tizen ???
+*.tpk
+*.wgt
+
+# ???
+.vscode/
+.idea/
+*.swp
+*~
+
+# macOS
+.DS_Store
+
+# Windows
+Thumbs.db
