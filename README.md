@@ -12,7 +12,7 @@
 ## 前置条件
 
 1. 安装 Samsung USB 驱动
-2. 下载 `sdb` (Samsung Debug Bridge) 放入 `bin/`:
+2. 下载 `sdb` (Samsung Debug Bridge) :
    * 从 Tizen Studio SDK: `C:\tizen-studio\tools\sdb.exe`
    * 或从 [developer.samsung.com](https://developer.samsung.com/tizen) 下载
 3. 手机开启 **USB 调试** (`*#*#84936#*#*`)
